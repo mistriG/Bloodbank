@@ -1,0 +1,55 @@
+# Gradle files
+.gradle/
+/build/
+/app/build/
+
+# Local configuration
+/local.properties
+.idea/
+*.iml
+
+# Build outputs
+*/build/
+*/captures/
+*.apk
+*.ap_
+*.aab
+
+# Java
+*.class
+
+# Kotlin
+*.kotlin_module
+
+# Android Studio Navigation editor temp files
+.navigation/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Misc
+.DS_Store
+/.vscode/
+
+# Crashlytics
+crashlytics.properties
+
+# Other
+.gradle
+gradle-app.setting
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties

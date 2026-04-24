@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "640014369475",
+    "project_id": "college-project-79433",
+    "storage_bucket": "college-project-79433.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640014369475:android:3503f89e35abb47f279876",
+        "android_client_info": {
+          "package_name": "com.example.bloodbank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh183ajII4WfrQhXT8nYKsspDFVtnhG2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

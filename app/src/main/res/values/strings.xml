@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Blood Bank</string>
+    
+    <!-- TODO: Replace with your actual Web Client ID from Firebase Console -->
+    <!-- Get it from: Firebase Console > Project Settings > Your App > OAuth Client ID -->
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID_HERE.apps.googleusercontent.com</string>
+    
+    <!-- GraphHopper Maps API Key for routing and directions -->
+    <string name="graphhopper_api_key">9d6abf1c-fb32-41a4-9f7d-54c3747b2418</string>
+</resources>
